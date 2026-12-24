@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754">
+<rect width="1240" height="1754" fill="#14213D"/>
+<polyline points="220,1480 220,650 620,285 1020,650 1020,1480" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="260,1480 260,680 620,340 980,680 980,1480" fill="none" stroke="#7A1F2B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,1480 300,710 620,395 940,710 940,1480" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="308" y="760" width="44" height="690" fill="#7A1F2B" stroke="#D4AF37" stroke-width="3"/>
+<polygon points="330,707 358,735 330,763 302,735" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linejoin="round"/>
+<rect x="888" y="760" width="44" height="690" fill="#7A1F2B" stroke="#D4AF37" stroke-width="3"/>
+<polygon points="910,707 938,735 910,763 882,735" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="220,1480 1020,1480" fill="none" stroke="#D4AF37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="175,1520 1065,1520" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="130,1560 1110,1560" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="620,261 644,285 620,309 596,285" fill="#7A1F2B" stroke="#D4AF37" stroke-width="3" stroke-linejoin="round"/>
+<text x="620" y="175" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">ROYAUME BAMOUN · FOUMBAN</text>
+<text x="620" y="740" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" text-anchor="middle" dominant-baseline="central">PAR LA VOLONTÉ</text>
+<text x="620" y="805" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" text-anchor="middle" dominant-baseline="central">DES DEUX FAMILLES</text>
+<text x="620" y="900" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="32" text-anchor="middle" dominant-baseline="central">FAMILLES [Nom] &amp; [Nom]</text>
+<text x="620" y="1030" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" text-anchor="middle" dominant-baseline="central">[PRÉNOM NOM]</text>
+<text x="620" y="1120" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="middle" dominant-baseline="central">&amp;</text>
+<text x="620" y="1210" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" text-anchor="middle" dominant-baseline="central">[PRÉNOM NOM]</text>
+<text x="620" y="1350" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="middle" dominant-baseline="central">[DATE] · [HEURE]</text>
+<text x="620" y="1425" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" dominant-baseline="central">[LIEU]</text>
+<text x="620" y="1640" fill="#F5F1E8" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central">Tenue traditionnelle · RSVP : [Téléphone]</text>
+</svg>

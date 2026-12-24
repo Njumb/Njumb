@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754">
+<rect width="1240" height="1754" fill="#23255E"/>
+<polyline points="115,100 115,1654" fill="none" stroke="#D9C7A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1125,100 1125,1654" fill="none" stroke="#D9C7A7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="115,80 135,100 115,120 95,100" fill="none" stroke="#C9A227" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1125,80 1145,100 1125,120 1105,100" fill="none" stroke="#C9A227" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="115,1634 135,1654 115,1674 95,1654" fill="none" stroke="#C9A227" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1125,1634 1145,1654 1125,1674 1105,1654" fill="none" stroke="#C9A227" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="620.0" cy="912.5" rx="335.0" ry="292.5" fill="none" stroke="#D9C7A7" stroke-width="2"/>
+<text x="620" y="200" fill="#D9C7A7" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="middle" dominant-baseline="central">BAMOUN · OUEST CAMEROUN</text>
+<text x="620" y="340" fill="#F7F3E8" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" text-anchor="middle" dominant-baseline="central">DEUX FAMILLES,</text>
+<text x="620" y="415" fill="#C9A227" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" text-anchor="middle" dominant-baseline="central">UNE MÊME ALLIANCE</text>
+<text x="620" y="565" fill="#D9C7A7" font-family="Arial, Helvetica, sans-serif" font-size="32" text-anchor="middle" dominant-baseline="central">FAMILLES [Nom] &amp; [Nom]</text>
+<text x="620" y="760" fill="#F7F3E8" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" text-anchor="middle" dominant-baseline="central">[PRÉNOM NOM]</text>
+<text x="620" y="870" fill="#C9A227" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" dominant-baseline="central">&amp;</text>
+<text x="620" y="980" fill="#F7F3E8" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" text-anchor="middle" dominant-baseline="central">[PRÉNOM NOM]</text>
+<polyline points="300,1100 940,1100" fill="none" stroke="#C9A227" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="620,1082 638,1100 620,1118 602,1100" fill="#23255E" stroke="#C9A227" stroke-width="3" stroke-linejoin="round"/>
+<text x="620" y="1230" fill="#F7F3E8" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="middle" dominant-baseline="central">[DATE] · [HEURE]</text>
+<text x="620" y="1305" fill="#D9C7A7" font-family="Arial, Helvetica, sans-serif" font-size="34" text-anchor="middle" dominant-baseline="central">[LIEU]</text>
+<text x="620" y="1480" fill="#D9C7A7" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central">Tenue traditionnelle souhaitée</text>
+<text x="620" y="1542" fill="#F7F3E8" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central">RSVP : [Téléphone]</text>
+</svg>
